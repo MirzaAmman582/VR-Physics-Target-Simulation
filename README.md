@@ -1,4 +1,5 @@
 # VR Physics-Based Target Simulation
+![VR Simulation Preview](simulation_preview.png)
 
 ## 📌 Project Overview
 An immersive Virtual Reality (VR) archery simulation developed using **Unity 6** and the **XR Interaction Toolkit**. The project focuses on high-fidelity physics interactions, spatial awareness, and dynamic difficulty scaling within a virtual environment.
